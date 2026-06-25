@@ -1,0 +1,82 @@
+---
+import fs from 'node:fs/promises';
+import path from 'node:path';
+
+const baseDir = path.join(process.cwd(), 'public', 'reference', "beginner-florist-course");
+const head = JSON.parse(await fs.readFile(path.join(baseDir, 'head.json'), 'utf8'));
+const sourceUrl = "https://whiteonwhite.co/beginner-florist-course/";
+const routeMap = {
+  "https://whiteonwhite.co/golden-floral-academy": "/golden-floral-academy/",
+  "https://whiteonwhite.co/beginner-florist-course": "/beginner-florist-course/"
+};
+const sourceHtml = await fs.readFile(path.join(baseDir, 'index.html'), 'utf8');
+let headHtml = sourceHtml.match(/<head\b[^>]*>([\s\S]*)<\/head>/i)?.[1] ?? '';
+const bodyMatch = sourceHtml.match(/<body\b([^>]*)>([\s\S]*)<\/body>/i);
+const bodyAttributes = bodyMatch?.[1] ?? '';
+const bodyClass = bodyAttributes.match(/\bclass="([^"]*)"/)?.[1];
+const deviceMode = bodyAttributes.match(/\bdata-elementor-device-mode="([^"]*)"/)?.[1];
+const rawBodyHtml = (bodyMatch?.[2] ?? '').replace(/\belementor-invisible\b/g, '');
+const localizeAssets = (html) => html
+  .replace(/<script\b[^>]*src=["']https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js[^>]*>\s*<\/script>/gi, '')
+  .replaceAll(
+    'https://whiteonwhite.co/wp-content/uploads/elementor/google-fonts/css/',
+    '/wp-content/uploads/elementor/google-fonts/css/',
+  )
+  .replaceAll(
+    'https://whiteonwhite.co/wp-content/uploads/elementor/google-fonts/fonts/',
+    '/wp-content/uploads/elementor/google-fonts/fonts/',
+  );
+
+const normalizeTarget = (href) => {
+  if (!href || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:')) {
+    return null;
+  }
+
+  try {
+    const resolvedUrl = new URL(href, sourceUrl);
+    const pathname = resolvedUrl.pathname.replace(/\/+$/, '') || '/';
+    return resolvedUrl.origin + pathname;
+  } catch {
+    return null;
+  }
+};
+
+const bodyHtml = rawBodyHtml.replace(/\bhref=(["'])([^"']+)\1/g, (match, quote, href) => {
+  const localRoute = routeMap[normalizeTarget(href)];
+  return localRoute ? `href=${quote}${localRoute}${quote}` : match;
+});
+
+const escapeHtml = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+const escapeAttr = (value) => escapeHtml(value).replaceAll('"', '&quot;');
+const upsertMeta = (html, selector, tag) => {
+  const pattern = selector === 'property'
+    ? new RegExp(`<meta\\\\s+[^>]*property=["']${tag.key}["'][^>]*>`, 'i')
+    : new RegExp(`<meta\\\\s+[^>]*name=["']${tag.key}["'][^>]*>`, 'i');
+  const rendered = selector === 'property'
+    ? `<meta property="${escapeAttr(tag.key)}" content="${escapeAttr(tag.content)}">`
+    : `<meta name="${escapeAttr(tag.key)}" content="${escapeAttr(tag.content)}">`;
+  return pattern.test(html) ? html.replace(pattern, rendered) : `${html}\n${rendered}`;
+};
+
+headHtml = headHtml.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(head.title)}</title>`);
+for (const meta of head.metas ?? []) {
+  if (meta.name && meta.content && ['description', 'keywords', 'robots', 'twitter:card', 'twitter:title', 'twitter:description'].includes(meta.name)) {
+    headHtml = upsertMeta(headHtml, 'name', { key: meta.name, content: meta.content });
+  }
+
+  if (meta.property && meta.content && ['og:title', 'og:description'].includes(meta.property)) {
+    headHtml = upsertMeta(headHtml, 'property', { key: meta.property, content: meta.content });
+  }
+}
+headHtml = localizeAssets(headHtml);
+const renderedBodyHtml = localizeAssets(bodyHtml);
+---
+
+<html>
+  <head>
+    <Fragment set:html={headHtml} />
+  </head>
+  <body class={bodyClass} data-elementor-device-mode={deviceMode}>
+    <Fragment set:html={renderedBodyHtml} />
+  </body>
+</html>

@@ -1,0 +1,18 @@
+---
+const targetRoute = '/golden-floral-academy/';
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="refresh" content={`0; url=${targetRoute}`} />
+    <title>Golden Floral Academy</title>
+    <script is:inline define:vars={{ targetRoute }}>
+      window.location.replace(targetRoute);
+    </script>
+  </head>
+  <body>
+    <a href={targetRoute} title="Open Golden Floral Academy">Open Golden Floral Academy</a>
+  </body>
+</html>

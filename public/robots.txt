@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+Sitemap: https://whiteonwhite.co/sitemap.xml
+Sitemap: https://whiteonwhite.co/wp-sitemap.xml

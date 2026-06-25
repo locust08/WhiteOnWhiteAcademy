@@ -1,0 +1,266 @@
+{
+  "title": "Beginner Florist Course Malaysia | White On White",
+  "metas": [
+    {
+      "charset": "UTF-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "description",
+      "content": "Learn floristry in a 4-day beginner course in Malaysia with hands-on bouquet, basket, box, stand, bridal bouquet, and corsage training."
+    },
+    {
+      "name": "keywords",
+      "content": "beginner florist course Malaysia, florist course Malaysia, floristry course Malaysia, flower arrangement course Malaysia, floral design class Malaysia, hand bouquet training, bridal bouquet training, corsage workshop, basket flower arrangement, box flower arrangement, stand flower arrangement, Ipoh florist course, White On White florist course"
+    },
+    {
+      "property": "og:title",
+      "content": "Beginner Florist Course Malaysia | White On White"
+    },
+    {
+      "property": "og:description",
+      "content": "Learn floristry in a 4-day beginner course in Malaysia with hands-on bouquet, basket, box, stand, bridal bouquet, and corsage training."
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Beginner Florist Course Malaysia | White On White"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Learn floristry in a 4-day beginner course in Malaysia with hands-on bouquet, basket, box, stand, bridal bouquet, and corsage training."
+    },
+    {
+      "name": "robots",
+      "content": "max-image-preview:large"
+    },
+    {
+      "name": "generator",
+      "content": "WordPress 7.0"
+    },
+    {
+      "name": "generator",
+      "content": "Elementor 4.0.5; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+    },
+    {
+      "name": "msapplication-TileImage",
+      "content": "https://whiteonwhite.co/wp-content/uploads/2025/08/cropped-whiteonwhite-favicon-300x300.png"
+    }
+  ],
+  "links": [
+    {
+      "rel": "profile",
+      "href": "https://gmpg.org/xfn/11"
+    },
+    {
+      "rel": "alternate",
+      "type": "application/rss+xml",
+      "title": "White On White Florist » Feed",
+      "href": "https://whiteonwhite.co/feed/"
+    },
+    {
+      "rel": "alternate",
+      "type": "application/rss+xml",
+      "title": "White On White Florist » Comments Feed",
+      "href": "https://whiteonwhite.co/comments/feed/"
+    },
+    {
+      "rel": "alternate",
+      "title": "oEmbed (JSON)",
+      "type": "application/json+oembed",
+      "href": "https://whiteonwhite.co/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwhiteonwhite.co%2Fbeginner-florist-course%2F"
+    },
+    {
+      "rel": "alternate",
+      "title": "oEmbed (XML)",
+      "type": "text/xml+oembed",
+      "href": "https://whiteonwhite.co/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwhiteonwhite.co%2Fbeginner-florist-course%2F&format=xml"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "hello-elementor-css",
+      "href": "https://whiteonwhite.co/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.7",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "hello-elementor-theme-style-css",
+      "href": "https://whiteonwhite.co/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.7",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "hello-elementor-header-footer-css",
+      "href": "https://whiteonwhite.co/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.7",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor/assets/css/conditionals/dialog.min.css?ver=4.0.5"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-frontend-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.0.5",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-post-12-css",
+      "href": "https://whiteonwhite.co/wp-content/uploads/elementor/css/post-12.css?ver=1781768024",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-icons-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.48.0",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "widget-spacer-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.0.5",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "e-animation-fadeInDown-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInDown.min.css?ver=4.0.5",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "widget-heading-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.0.5",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "widget-image-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.0.5",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "swiper-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "e-swiper-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.0.5",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "widget-gallery-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor-pro/assets/css/widget-gallery.min.css?ver=3.33.2",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-gallery-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor/assets/lib/e-gallery/css/e-gallery.min.css?ver=1.2.0",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "e-transitions-css",
+      "href": "https://whiteonwhite.co/wp-content/plugins/elementor-pro/assets/css/conditionals/transitions.min.css?ver=3.33.2",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-post-195-css",
+      "href": "https://whiteonwhite.co/wp-content/uploads/elementor/css/post-195.css?ver=1781781767",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-post-37-css",
+      "href": "https://whiteonwhite.co/wp-content/uploads/elementor/css/post-37.css?ver=1781768024",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-post-48-css",
+      "href": "https://whiteonwhite.co/wp-content/uploads/elementor/css/post-48.css?ver=1781768024",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-gf-local-cormorantsc-css",
+      "href": "https://whiteonwhite.co/wp-content/uploads/elementor/google-fonts/css/cormorantsc.css?ver=1745042473",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-gf-local-robotoslab-css",
+      "href": "https://whiteonwhite.co/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1745042479",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-gf-local-roboto-css",
+      "href": "https://whiteonwhite.co/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1745042495",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-gf-local-playfairdisplay-css",
+      "href": "https://whiteonwhite.co/wp-content/uploads/elementor/google-fonts/css/playfairdisplay.css?ver=1752836349",
+      "media": "all"
+    },
+    {
+      "rel": "stylesheet",
+      "id": "elementor-gf-local-sourcesans3-css",
+      "href": "https://whiteonwhite.co/wp-content/uploads/elementor/google-fonts/css/sourcesans3.css?ver=1752836346",
+      "media": "all"
+    },
+    {
+      "rel": "https://api.w.org/",
+      "href": "https://whiteonwhite.co/wp-json/"
+    },
+    {
+      "rel": "alternate",
+      "title": "JSON",
+      "type": "application/json",
+      "href": "https://whiteonwhite.co/wp-json/wp/v2/pages/195"
+    },
+    {
+      "rel": "EditURI",
+      "type": "application/rsd+xml",
+      "title": "RSD",
+      "href": "https://whiteonwhite.co/xmlrpc.php?rsd"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://whiteonwhite.co/beginner-florist-course/"
+    },
+    {
+      "rel": "shortlink",
+      "href": "https://whiteonwhite.co/?p=195"
+    },
+    {
+      "rel": "icon",
+      "href": "https://whiteonwhite.co/wp-content/uploads/2025/08/cropped-whiteonwhite-favicon-150x150.png",
+      "sizes": "32x32"
+    },
+    {
+      "rel": "icon",
+      "href": "https://whiteonwhite.co/wp-content/uploads/2025/08/cropped-whiteonwhite-favicon-300x300.png",
+      "sizes": "192x192"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://whiteonwhite.co/wp-content/uploads/2025/08/cropped-whiteonwhite-favicon-300x300.png"
+    }
+  ]
+}
